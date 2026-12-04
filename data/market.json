@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 09:15 UTC",
+  "updated_at": "2026-12-04 16:10 UTC",
   "stocks": [
     {
       "code": "1414",
@@ -2309,9 +2309,9 @@
       "sma75": 22269.1,
       "rsi14": 51.3,
       "volume_ratio": 0.8,
-      "technical": 64,
+      "technical": 63,
       "flow": 55,
-      "score": 62,
+      "score": 61,
       "action": "監視",
       "buy_zone": [
         18986.2,
