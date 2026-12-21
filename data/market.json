@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 14:09 UTC",
+  "updated_at": "2026-12-21 17:00 UTC",
   "stocks": [
     {
       "code": "1414",
@@ -969,9 +969,9 @@
       "sma75": 4343.0,
       "rsi14": 53.5,
       "volume_ratio": 0.81,
-      "technical": 63,
+      "technical": 62,
       "flow": 55,
-      "score": 61,
+      "score": 60,
       "action": "監視",
       "buy_zone": [
         3812.3,
@@ -1009,9 +1009,9 @@
       "sma75": 1315.9,
       "rsi14": 41.5,
       "volume_ratio": 2.24,
-      "technical": 45,
+      "technical": 44,
       "flow": 76,
-      "score": 53,
+      "score": 52,
       "action": "監視",
       "buy_zone": [
         1162.4,
@@ -1029,17 +1029,17 @@
       "sma75": 797.6,
       "rsi14": 53.4,
       "volume_ratio": 0.29,
-      "technical": 48,
+      "technical": 49,
       "flow": 27,
-      "score": 43,
+      "score": 44,
       "action": "監視",
       "buy_zone": [
         708.6,
         737.9
       ],
-      "take": 1190.3,
+      "take": 1165.6,
       "stop": 652.5,
-      "upside": 64
+      "upside": 61
     },
     {
       "code": "5287",
@@ -2189,9 +2189,9 @@
       "sma75": 3696.1,
       "rsi14": 47.2,
       "volume_ratio": 0.96,
-      "technical": 51,
+      "technical": 50,
       "flow": 44,
-      "score": 49,
+      "score": 48,
       "action": "監視",
       "buy_zone": [
         2891.1,
@@ -2729,9 +2729,9 @@
       "sma75": 760.3,
       "rsi14": 62.9,
       "volume_ratio": 0.47,
-      "technical": 64,
+      "technical": 63,
       "flow": 47,
-      "score": 60,
+      "score": 59,
       "action": "監視",
       "buy_zone": [
         713.5,
