@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 14:57 UTC",
+  "updated_at": "2026-12-28 17:59 UTC",
   "stocks": [
     {
       "code": "1414",
@@ -444,21 +444,21 @@
     {
       "code": "2638",
       "name": "グローバルX ロボティクス＆AI-日本株式 ETF",
-      "price": 2399.0,
-      "sma25": 2237.9,
-      "sma75": 2429.3,
-      "rsi14": 65.2,
-      "volume_ratio": 1.37,
-      "technical": 58,
-      "flow": 69,
-      "score": 61,
+      "price": 2411.0,
+      "sma25": 2266.1,
+      "sma75": 2425.2,
+      "rsi14": 62.7,
+      "volume_ratio": 1.56,
+      "technical": 64,
+      "flow": 74,
+      "score": 66,
       "action": "監視",
       "buy_zone": [
-        2170.7,
-        2260.2
+        2198.1,
+        2288.8
       ],
       "take": 3055.7,
-      "stop": 2159.1,
+      "stop": 2169.9,
       "upside": 27
     },
     {
